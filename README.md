@@ -139,6 +139,15 @@ Validation Logic, Animation, and Preview Update Note: <br>
 
 Final Output:
 
+<img width="221" height="712" alt="image" src="https://github.com/user-attachments/assets/24eaffa1-7c6d-409a-85d6-1a2fe0fa7d89" />
+<img width="221" height="712" alt="image" src="https://github.com/user-attachments/assets/208073e0-ac17-4c2d-947a-5049df4d41bd" />
+<img width="221" height="712" alt="image" src="https://github.com/user-attachments/assets/0ee73a94-f5ae-4796-8023-4fbab9860dda" />
+<img width="221" height="712" alt="image" src="https://github.com/user-attachments/assets/2f5bf697-03ac-4925-b6c4-f7d0f1673db0" />
+<img width="221" height="712" alt="image" src="https://github.com/user-attachments/assets/d39975b8-a352-4f3d-8c35-c64c8d622a2e" />
+<img width="221" height="712" alt="image" src="https://github.com/user-attachments/assets/6174921d-a42a-49f2-9556-cf0c8925061c" />
+
+My validation logic ensures that required fields are not empty and follow proper formats (such as email structure) before allowing the user to save their profile. For animations, I use smooth transitions to provide visual feedback when inputs are focused or when validation errors appear, helping guide the user’s attention. The profile preview updates automatically by syncing form inputs with state variables, which trigger a re-render whenever the user types or selects new values. This creates a responsive and real-time preview experience without requiring a manual refresh.
+
 ---
 
 ## Week 5 Activity 1: Theme Switcher
